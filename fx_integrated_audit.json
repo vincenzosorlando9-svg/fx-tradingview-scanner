@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-08T23:49:11.974368+00:00",
+  "generated_at_utc": "2026-12-09T08:01:25.590042+00:00",
   "purpose": "FULL_SOURCE_AUDIT_NOT_EXECUTABLE_TRADE_ORDERS",
   "sources": {
     "technicals": {
       "status": "STALE",
-      "age_minutes": 46349.3
+      "age_minutes": 46841.5
     },
     "dashboard": {
       "status": "STALE",
-      "age_minutes": 46349.2
+      "age_minutes": 46841.4
     },
     "calendar": {
-      "status": "STALE",
-      "age_minutes": 214.0
+      "status": "FRESH",
+      "age_minutes": 148.5
     },
     "ff_markets": {
       "status": "STALE",
-      "age_minutes": 575.5
+      "age_minutes": 431.6
     },
     "volatility": {
       "status": "STALE",
-      "age_minutes": 46349.3
+      "age_minutes": 46841.6
     },
     "kospi_te_public_page": {
       "status": "DATED_DAILY_CONTEXT",
@@ -30,36 +30,36 @@
     },
     "macro_snapshot": {
       "status": "STALE",
-      "age_minutes": 76310.4
+      "age_minutes": 76802.6
     },
     "macro_raw": {
       "status": "STALE",
-      "age_minutes": 76310.4
+      "age_minutes": 76802.6
     },
     "macro_news": {
       "status": "STALE",
-      "age_minutes": 76310.4
+      "age_minutes": 76802.6
     },
     "unified_signals": {
       "status": "STALE",
-      "age_minutes": 46349.1
+      "age_minutes": 46841.3
     },
     "economic_actuals": {
       "status": "STALE",
-      "age_minutes": 76310.5
+      "age_minutes": 76802.7
     },
     "range_context": {
       "status": "STALE",
-      "age_minutes": 76310.4
+      "age_minutes": 76802.6
     },
     "retail": {
       "status": "STALE",
-      "age_minutes": 76310.4
+      "age_minutes": 76802.6
     }
   },
   "macro_layers": {
     "reuters_fxstreet_catalysts": "UNAVAILABLE",
-    "calendar_schedule": "UNAVAILABLE",
+    "calendar_schedule": "VERIFIED_WEEKLY_SCHEDULE_NO_OFFICIAL_ACTUALS",
     "economic_actuals": "UNAVAILABLE",
     "sovereign_yield_differentials": "UNAVAILABLE",
     "policy_rates": "UNAVAILABLE",
@@ -79,12 +79,12 @@
   "asian_risk_context": {
     "source": "Trading Economics public KOSPI page (no key)",
     "status": "DATED_DAILY_CONTEXT",
-    "daily_reference_change_pct": 2.0,
-    "daily_reference_level": 5328.0,
-    "reference_date_kst": "2026-12-08",
-    "risk_tier": "POSITIVE_DAILY_BACKGROUND",
-    "dated_news_headline": "South Korean Shares Rebound",
-    "dated_news_day": "2026-12-08",
+    "daily_reference_change_pct": -0.96,
+    "daily_reference_level": 5277.0,
+    "reference_date_kst": "2026-12-09",
+    "risk_tier": "NEUTRAL_DAILY_BACKGROUND",
+    "dated_news_headline": "South Korean Shares Decline Ahead of Nvidia Earnings",
+    "dated_news_day": "2026-12-09",
     "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
     "verified_intraday_quote": false,
     "execution_allowed": false
@@ -109,11 +109,288 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "M2 Money Supply y/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "New Loans",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "220B",
+          "previous": "-100B",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "2.9%",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.4%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "3.7%",
+          "previous": "3.7%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Claims",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "192K",
+          "previous": "181K",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Natural Gas Storage",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T10:30:00-05:00",
+          "forecast": "-27B",
+          "previous": "-24B",
+          "actual": null,
+          "minutes_until": 1889,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "30-y Bond Auction",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T13:01:00-05:00",
+          "forecast": "",
+          "previous": "5.44|2.4",
+          "actual": null,
+          "minutes_until": 2040,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Budget Balance",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T14:00:00-05:00",
+          "forecast": "-264.7B",
+          "previous": "-404.1B",
+          "actual": null,
+          "minutes_until": 2099,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Mid-Year Economic and Fiscal Outlook",
+          "currency": "AUD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T19:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 2402,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -121,12 +398,12 @@
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
         "status": "DATED_DAILY_CONTEXT",
-        "daily_reference_change_pct": 2.0,
-        "daily_reference_level": 5328.0,
-        "reference_date_kst": "2026-12-08",
-        "risk_tier": "POSITIVE_DAILY_BACKGROUND",
-        "dated_news_headline": "South Korean Shares Rebound",
-        "dated_news_day": "2026-12-08",
+        "daily_reference_change_pct": -0.96,
+        "daily_reference_level": 5277.0,
+        "reference_date_kst": "2026-12-09",
+        "risk_tier": "NEUTRAL_DAILY_BACKGROUND",
+        "dated_news_headline": "South Korean Shares Decline Ahead of Nvidia Earnings",
+        "dated_news_day": "2026-12-09",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
         "verified_intraday_quote": false,
         "execution_allowed": false
@@ -157,11 +434,310 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Visitor Arrivals m/m",
+          "currency": "NZD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T16:45:00-05:00",
+          "forecast": "",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 824,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "M2 Money Supply y/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "New Loans",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "220B",
+          "previous": "-100B",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "2.9%",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.4%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "3.7%",
+          "previous": "3.7%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Claims",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "192K",
+          "previous": "181K",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Natural Gas Storage",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T10:30:00-05:00",
+          "forecast": "-27B",
+          "previous": "-24B",
+          "actual": null,
+          "minutes_until": 1889,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "30-y Bond Auction",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T13:01:00-05:00",
+          "forecast": "",
+          "previous": "5.44|2.4",
+          "actual": null,
+          "minutes_until": 2040,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Budget Balance",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T14:00:00-05:00",
+          "forecast": "-264.7B",
+          "previous": "-404.1B",
+          "actual": null,
+          "minutes_until": 2099,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BusinessNZ Manufacturing Index",
+          "currency": "NZD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T16:30:00-05:00",
+          "forecast": "",
+          "previous": "54.9",
+          "actual": null,
+          "minutes_until": 2249,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Visitor Arrivals m/m",
+          "currency": "NZD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T16:45:00-05:00",
+          "forecast": "",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 824,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -169,12 +745,12 @@
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
         "status": "DATED_DAILY_CONTEXT",
-        "daily_reference_change_pct": 2.0,
-        "daily_reference_level": 5328.0,
-        "reference_date_kst": "2026-12-08",
-        "risk_tier": "POSITIVE_DAILY_BACKGROUND",
-        "dated_news_headline": "South Korean Shares Rebound",
-        "dated_news_day": "2026-12-08",
+        "daily_reference_change_pct": -0.96,
+        "daily_reference_level": 5277.0,
+        "reference_date_kst": "2026-12-09",
+        "risk_tier": "NEUTRAL_DAILY_BACKGROUND",
+        "dated_news_headline": "South Korean Shares Decline Ahead of Nvidia Earnings",
+        "dated_news_day": "2026-12-09",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
         "verified_intraday_quote": false,
         "execution_allowed": false
@@ -205,11 +781,355 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
-      "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "upcoming_48h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Eurogroup Meetings",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T05:15:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 1574,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "2.9%",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.4%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "3.7%",
+          "previous": "3.7%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Claims",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "192K",
+          "previous": "181K",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Natural Gas Storage",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T10:30:00-05:00",
+          "forecast": "-27B",
+          "previous": "-24B",
+          "actual": null,
+          "minutes_until": 1889,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "30-y Bond Auction",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T13:01:00-05:00",
+          "forecast": "",
+          "previous": "5.44|2.4",
+          "actual": null,
+          "minutes_until": 2040,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Budget Balance",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T14:00:00-05:00",
+          "forecast": "-264.7B",
+          "previous": "-404.1B",
+          "actual": null,
+          "minutes_until": 2099,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "French Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:45:00-05:00",
+          "forecast": "-0.7%",
+          "previous": "-0.7%",
+          "actual": null,
+          "minutes_until": 2864,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "imminent_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        }
+      ],
+      "event_risk": "IMMINENT_EVENT",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -244,11 +1164,377 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
-      "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "upcoming_48h_events": [
+        {
+          "title": "MPC Member Breeden Speaks",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T05:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 119,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "RICS House Price Balance",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T19:01:00-05:00",
+          "forecast": "-37%",
+          "previous": "-36%",
+          "actual": null,
+          "minutes_until": 960,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "2.9%",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.4%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "3.7%",
+          "previous": "3.7%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Claims",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "192K",
+          "previous": "181K",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Natural Gas Storage",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T10:30:00-05:00",
+          "forecast": "-27B",
+          "previous": "-24B",
+          "actual": null,
+          "minutes_until": 1889,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "30-y Bond Auction",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T13:01:00-05:00",
+          "forecast": "",
+          "previous": "5.44|2.4",
+          "actual": null,
+          "minutes_until": 2040,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Budget Balance",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T14:00:00-05:00",
+          "forecast": "-264.7B",
+          "previous": "-404.1B",
+          "actual": null,
+          "minutes_until": 2099,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "GDP m/m",
+          "currency": "GBP",
+          "impact": "High",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "0.1%",
+          "previous": "0.2%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Construction Output m/m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "-0.3%",
+          "previous": "0.8%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Goods Trade Balance",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "-21.0B",
+          "previous": "-22.3B",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Index of Services 3m/3m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "0.6%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Industrial Production m/m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Manufacturing Production m/m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "0.0%",
+          "previous": "0.7%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "MPC Member Breeden Speaks",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T05:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 119,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "RICS House Price Balance",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T19:01:00-05:00",
+          "forecast": "-37%",
+          "previous": "-36%",
+          "actual": null,
+          "minutes_until": 960,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "imminent_events": [
+        {
+          "title": "MPC Member Breeden Speaks",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T05:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 119,
+          "time_status": "IMMINENT"
+        }
+      ],
+      "event_risk": "IMMINENT_EVENT",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -283,11 +1569,299 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "2.9%",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.4%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "3.7%",
+          "previous": "3.7%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Claims",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "192K",
+          "previous": "181K",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Natural Gas Storage",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T10:30:00-05:00",
+          "forecast": "-27B",
+          "previous": "-24B",
+          "actual": null,
+          "minutes_until": 1889,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "30-y Bond Auction",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T13:01:00-05:00",
+          "forecast": "",
+          "previous": "5.44|2.4",
+          "actual": null,
+          "minutes_until": 2040,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Budget Balance",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T14:00:00-05:00",
+          "forecast": "-264.7B",
+          "previous": "-404.1B",
+          "actual": null,
+          "minutes_until": 2099,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -295,12 +1869,12 @@
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
         "status": "DATED_DAILY_CONTEXT",
-        "daily_reference_change_pct": 2.0,
-        "daily_reference_level": 5328.0,
-        "reference_date_kst": "2026-12-08",
-        "risk_tier": "POSITIVE_DAILY_BACKGROUND",
-        "dated_news_headline": "South Korean Shares Rebound",
-        "dated_news_day": "2026-12-08",
+        "daily_reference_change_pct": -0.96,
+        "daily_reference_level": 5277.0,
+        "reference_date_kst": "2026-12-09",
+        "risk_tier": "NEUTRAL_DAILY_BACKGROUND",
+        "dated_news_headline": "South Korean Shares Decline Ahead of Nvidia Earnings",
+        "dated_news_day": "2026-12-09",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
         "verified_intraday_quote": false,
         "execution_allowed": false
@@ -331,11 +1905,90 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": true,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "M2 Money Supply y/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "New Loans",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "220B",
+          "previous": "-100B",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Mid-Year Economic and Fiscal Outlook",
+          "currency": "AUD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T19:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 2402,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -343,12 +1996,12 @@
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
         "status": "DATED_DAILY_CONTEXT",
-        "daily_reference_change_pct": 2.0,
-        "daily_reference_level": 5328.0,
-        "reference_date_kst": "2026-12-08",
-        "risk_tier": "POSITIVE_DAILY_BACKGROUND",
-        "dated_news_headline": "South Korean Shares Rebound",
-        "dated_news_day": "2026-12-08",
+        "daily_reference_change_pct": -0.96,
+        "daily_reference_level": 5277.0,
+        "reference_date_kst": "2026-12-09",
+        "risk_tier": "NEUTRAL_DAILY_BACKGROUND",
+        "dated_news_headline": "South Korean Shares Decline Ahead of Nvidia Earnings",
+        "dated_news_day": "2026-12-09",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
         "verified_intraday_quote": false,
         "execution_allowed": false
@@ -379,11 +2032,112 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": true,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Visitor Arrivals m/m",
+          "currency": "NZD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T16:45:00-05:00",
+          "forecast": "",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 824,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "M2 Money Supply y/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "New Loans",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T04:03:00-05:00",
+          "forecast": "220B",
+          "previous": "-100B",
+          "actual": null,
+          "minutes_until": 1502,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BusinessNZ Manufacturing Index",
+          "currency": "NZD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T16:30:00-05:00",
+          "forecast": "",
+          "previous": "54.9",
+          "actual": null,
+          "minutes_until": 2249,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Visitor Arrivals m/m",
+          "currency": "NZD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T16:45:00-05:00",
+          "forecast": "",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 824,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -391,12 +2145,12 @@
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
         "status": "DATED_DAILY_CONTEXT",
-        "daily_reference_change_pct": 2.0,
-        "daily_reference_level": 5328.0,
-        "reference_date_kst": "2026-12-08",
-        "risk_tier": "POSITIVE_DAILY_BACKGROUND",
-        "dated_news_headline": "South Korean Shares Rebound",
-        "dated_news_day": "2026-12-08",
+        "daily_reference_change_pct": -0.96,
+        "daily_reference_level": 5277.0,
+        "reference_date_kst": "2026-12-09",
+        "risk_tier": "NEUTRAL_DAILY_BACKGROUND",
+        "dated_news_headline": "South Korean Shares Decline Ahead of Nvidia Earnings",
+        "dated_news_day": "2026-12-09",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
         "verified_intraday_quote": false,
         "execution_allowed": false
@@ -427,11 +2181,157 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": true,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
-      "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "upcoming_48h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Eurogroup Meetings",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T05:15:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 1574,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "French Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:45:00-05:00",
+          "forecast": "-0.7%",
+          "previous": "-0.7%",
+          "actual": null,
+          "minutes_until": 2864,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BSI Manufacturing Index",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "8.2",
+          "previous": "7.6",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "PPI y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T18:50:00-05:00",
+          "forecast": "7.1%",
+          "previous": "7.1%",
+          "actual": null,
+          "minutes_until": 949,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "imminent_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        }
+      ],
+      "event_risk": "IMMINENT_EVENT",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -439,12 +2339,12 @@
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
         "status": "DATED_DAILY_CONTEXT",
-        "daily_reference_change_pct": 2.0,
-        "daily_reference_level": 5328.0,
-        "reference_date_kst": "2026-12-08",
-        "risk_tier": "POSITIVE_DAILY_BACKGROUND",
-        "dated_news_headline": "South Korean Shares Rebound",
-        "dated_news_day": "2026-12-08",
+        "daily_reference_change_pct": -0.96,
+        "daily_reference_level": 5277.0,
+        "reference_date_kst": "2026-12-09",
+        "risk_tier": "NEUTRAL_DAILY_BACKGROUND",
+        "dated_news_headline": "South Korean Shares Decline Ahead of Nvidia Earnings",
+        "dated_news_day": "2026-12-09",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
         "verified_intraday_quote": false,
         "execution_allowed": false
@@ -475,11 +2375,179 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
-      "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "upcoming_48h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "BOC Rate Statement",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Overnight Rate",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "2.75%",
+          "previous": "2.50%",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BOC Press Conference",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Eurogroup Meetings",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T05:15:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 1574,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "French Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:45:00-05:00",
+          "forecast": "-0.7%",
+          "previous": "-0.7%",
+          "actual": null,
+          "minutes_until": 2864,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "BOC Rate Statement",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Overnight Rate",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "2.75%",
+          "previous": "2.50%",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BOC Press Conference",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "imminent_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        }
+      ],
+      "event_risk": "IMMINENT_EVENT",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -514,11 +2582,321 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "BOC Rate Statement",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Overnight Rate",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "2.75%",
+          "previous": "2.50%",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BOC Press Conference",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Core CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "2.9%",
+          "previous": "2.6%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI m/m",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.4%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "CPI y/y",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "3.7%",
+          "previous": "3.7%",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Claims",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T08:30:00-05:00",
+          "forecast": "192K",
+          "previous": "181K",
+          "actual": null,
+          "minutes_until": 1769,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Natural Gas Storage",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T10:30:00-05:00",
+          "forecast": "-27B",
+          "previous": "-24B",
+          "actual": null,
+          "minutes_until": 1889,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "30-y Bond Auction",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T13:01:00-05:00",
+          "forecast": "",
+          "previous": "5.44|2.4",
+          "actual": null,
+          "minutes_until": 2040,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Budget Balance",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T14:00:00-05:00",
+          "forecast": "-264.7B",
+          "previous": "-404.1B",
+          "actual": null,
+          "minutes_until": 2099,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "BOC Rate Statement",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Overnight Rate",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T09:45:00-05:00",
+          "forecast": "2.75%",
+          "previous": "2.50%",
+          "actual": null,
+          "minutes_until": 404,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Existing Home Sales",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "3.65B",
+          "previous": "3.75M",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Final Wholesale Inventories m/m",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:00:00-05:00",
+          "forecast": "0.8%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 419,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "BOC Press Conference",
+          "currency": "CAD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "currency": "USD",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T10:30:00-05:00",
+          "forecast": "1.5M",
+          "previous": "3.3M",
+          "actual": null,
+          "minutes_until": 449,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Federal Funds Rate",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Economic Projections",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Statement",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 659,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "FOMC Press Conference",
+          "currency": "USD",
+          "impact": "High",
+          "event_at_et": "2026-12-09T14:30:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 689,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -553,11 +2931,234 @@
       "h4_ema20_50": "MIXED",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
-      "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "upcoming_48h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "MPC Member Breeden Speaks",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T05:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 119,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "RICS House Price Balance",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T19:01:00-05:00",
+          "forecast": "-37%",
+          "previous": "-36%",
+          "actual": null,
+          "minutes_until": 960,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Eurogroup Meetings",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T05:15:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 1574,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "GDP m/m",
+          "currency": "GBP",
+          "impact": "High",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "0.1%",
+          "previous": "0.2%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Construction Output m/m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "-0.3%",
+          "previous": "0.8%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Goods Trade Balance",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "-21.0B",
+          "previous": "-22.3B",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Index of Services 3m/3m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "0.6%",
+          "previous": "0.9%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Industrial Production m/m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "-0.1%",
+          "previous": "0.3%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Manufacturing Production m/m",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:00:00-05:00",
+          "forecast": "0.0%",
+          "previous": "0.7%",
+          "actual": null,
+          "minutes_until": 2819,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "French Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-11T02:45:00-05:00",
+          "forecast": "-0.7%",
+          "previous": "-0.7%",
+          "actual": null,
+          "minutes_until": 2864,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "MPC Member Breeden Speaks",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T05:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 119,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "German Buba President Nagel Speaks",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T13:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 599,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "RICS House Price Balance",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T19:01:00-05:00",
+          "forecast": "-37%",
+          "previous": "-36%",
+          "actual": null,
+          "minutes_until": 960,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Final CPI m/m",
+          "currency": "EUR",
+          "impact": "Low",
+          "event_at_et": "2026-12-10T02:00:00-05:00",
+          "forecast": "-0.5%",
+          "previous": "-0.5%",
+          "actual": null,
+          "minutes_until": 1379,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "imminent_events": [
+        {
+          "title": "ECB President Lagarde Speaks",
+          "currency": "EUR",
+          "impact": "Medium",
+          "event_at_et": "2026-12-09T04:10:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 69,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "MPC Member Breeden Speaks",
+          "currency": "GBP",
+          "impact": "Low",
+          "event_at_et": "2026-12-09T05:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 119,
+          "time_status": "IMMINENT"
+        }
+      ],
+      "event_risk": "IMMINENT_EVENT",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -582,7 +3183,6 @@
   "calendar_first_rule": "Every pair MUST display all upcoming events for both currencies in next 24 hours, regardless of impact. IMMINENT within 120 minutes prevents a normal entry signal; include forecasts and previous values. Do not infer releases from missing actuals.",
   "unverified_layers": [
     "reuters_fxstreet_catalysts",
-    "calendar_schedule",
     "economic_actuals",
     "sovereign_yield_differentials",
     "policy_rates",
