@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-24T14:58:00.826966+00:00",
+  "generated_at_utc": "2026-12-24T20:36:12.413806+00:00",
   "purpose": "FULL_SOURCE_AUDIT_NOT_EXECUTABLE_TRADE_ORDERS",
   "sources": {
     "technicals": {
       "status": "STALE",
-      "age_minutes": 68858.1
+      "age_minutes": 69196.3
     },
     "dashboard": {
       "status": "STALE",
-      "age_minutes": 68858.0
+      "age_minutes": 69196.2
     },
     "calendar": {
-      "status": "STALE",
-      "age_minutes": 216.5
+      "status": "FRESH",
+      "age_minutes": 117.4
     },
     "ff_markets": {
       "status": "STALE",
-      "age_minutes": 326.2
+      "age_minutes": 226.5
     },
     "volatility": {
       "status": "STALE",
-      "age_minutes": 68858.1
+      "age_minutes": 69196.3
     },
     "kospi_te_public_page": {
       "status": "DATED_DAILY_CONTEXT",
@@ -30,36 +30,36 @@
     },
     "macro_snapshot": {
       "status": "STALE",
-      "age_minutes": 98819.2
+      "age_minutes": 99157.4
     },
     "macro_raw": {
       "status": "STALE",
-      "age_minutes": 98819.2
+      "age_minutes": 99157.4
     },
     "macro_news": {
       "status": "STALE",
-      "age_minutes": 98819.2
+      "age_minutes": 99157.4
     },
     "unified_signals": {
       "status": "STALE",
-      "age_minutes": 68857.9
+      "age_minutes": 69196.1
     },
     "economic_actuals": {
       "status": "STALE",
-      "age_minutes": 98819.3
+      "age_minutes": 99157.5
     },
     "range_context": {
       "status": "STALE",
-      "age_minutes": 98819.2
+      "age_minutes": 99157.4
     },
     "retail": {
       "status": "STALE",
-      "age_minutes": 98819.2
+      "age_minutes": 99157.4
     }
   },
   "macro_layers": {
     "reuters_fxstreet_catalysts": "UNAVAILABLE",
-    "calendar_schedule": "UNAVAILABLE",
+    "calendar_schedule": "VERIFIED_WEEKLY_SCHEDULE_NO_OFFICIAL_ACTUALS",
     "economic_actuals": "UNAVAILABLE",
     "sovereign_yield_differentials": "UNAVAILABLE",
     "policy_rates": "UNAVAILABLE",
@@ -109,11 +109,91 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
-      "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "upcoming_48h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "AUD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-24T16:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 24,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "AUD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-24T16:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 24,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "imminent_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "AUD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-24T16:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 24,
+          "time_status": "IMMINENT"
+        }
+      ],
+      "event_risk": "IMMINENT_EVENT",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -157,11 +237,57 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -205,11 +331,101 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -244,11 +460,57 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "GBP",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T03:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 684,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "GBP",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T03:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 684,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -283,11 +545,101 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -331,11 +683,135 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": true,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
-      "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "upcoming_48h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "AUD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-24T16:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 24,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "AUD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-24T16:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 24,
+          "time_status": "IMMINENT"
+        },
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "imminent_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "AUD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-24T16:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 24,
+          "time_status": "IMMINENT"
+        }
+      ],
+      "event_risk": "IMMINENT_EVENT",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -379,11 +855,101 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": true,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Foreign Direct Investment ytd/y",
+          "currency": "CNY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "-2.4%",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -427,11 +993,145 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": true,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Tokyo Core CPI y/y",
+          "currency": "JPY",
+          "impact": "Medium",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "3.2%",
+          "previous": "2.9%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Unemployment Rate",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-24T18:30:00-05:00",
+          "forecast": "2.4%",
+          "previous": "2.4%",
+          "actual": null,
+          "minutes_until": 174,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Housing Starts y/y",
+          "currency": "JPY",
+          "impact": "Low",
+          "event_at_et": "2026-12-25T00:00:00-05:00",
+          "forecast": "0.5%",
+          "previous": "-10.0%",
+          "actual": null,
+          "minutes_until": 504,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -475,11 +1175,101 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "CAD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "CAD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -514,11 +1304,57 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "CAD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "Bank Holiday",
+          "currency": "CAD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "USD",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T08:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 984,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -553,11 +1389,101 @@
       "h4_ema20_50": "MIXED",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [],
-      "next_24h_events": [],
+      "upcoming_48h_events": [
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "GBP",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T03:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 684,
+          "time_status": "UPCOMING"
+        }
+      ],
+      "next_24h_events": [
+        {
+          "title": "French Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:01:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 625,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "German Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:02:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 626,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Italian Bank Holiday",
+          "currency": "EUR",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T02:03:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 627,
+          "time_status": "UPCOMING"
+        },
+        {
+          "title": "Bank Holiday",
+          "currency": "GBP",
+          "impact": "Holiday",
+          "event_at_et": "2026-12-25T03:00:00-05:00",
+          "forecast": "",
+          "previous": "",
+          "actual": null,
+          "minutes_until": 684,
+          "time_status": "UPCOMING"
+        }
+      ],
       "imminent_events": [],
-      "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "UNVERIFIED",
+      "event_risk": "EVENT_WITHIN_24H",
+      "calendar_coverage": "VERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
@@ -582,7 +1508,6 @@
   "calendar_first_rule": "Every pair MUST display all upcoming events for both currencies in next 24 hours, regardless of impact. IMMINENT within 120 minutes prevents a normal entry signal; include forecasts and previous values. Do not infer releases from missing actuals.",
   "unverified_layers": [
     "reuters_fxstreet_catalysts",
-    "calendar_schedule",
     "economic_actuals",
     "sovereign_yield_differentials",
     "policy_rates",
