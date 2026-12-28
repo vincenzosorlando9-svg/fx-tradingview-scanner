@@ -1,65 +1,65 @@
 {
-  "generated_at_utc": "2026-12-28T02:59:21.364237+00:00",
+  "generated_at_utc": "2026-12-28T11:13:33.192714+00:00",
   "purpose": "FULL_SOURCE_AUDIT_NOT_EXECUTABLE_TRADE_ORDERS",
   "sources": {
     "technicals": {
       "status": "STALE",
-      "age_minutes": 73899.5
+      "age_minutes": 74393.7
     },
     "dashboard": {
       "status": "STALE",
-      "age_minutes": 73899.4
+      "age_minutes": 74393.6
     },
     "calendar": {
-      "status": "FRESH",
-      "age_minutes": 124.8
+      "status": "STALE",
+      "age_minutes": 196.2
     },
     "ff_markets": {
       "status": "STALE",
-      "age_minutes": 123.7
+      "age_minutes": 195.4
     },
     "volatility": {
       "status": "STALE",
-      "age_minutes": 73899.5
+      "age_minutes": 74393.7
     },
     "kospi_te_public_page": {
-      "status": "DATED_NEWS_CONTEXT_ONLY",
+      "status": "DATED_DAILY_CONTEXT",
       "age_minutes": 0.0,
       "source_url": "https://tradingeconomics.com/south-korea/stock-market",
       "verified_intraday_quote": false
     },
     "macro_snapshot": {
       "status": "STALE",
-      "age_minutes": 103860.6
+      "age_minutes": 104354.7
     },
     "macro_raw": {
       "status": "STALE",
-      "age_minutes": 103860.6
+      "age_minutes": 104354.8
     },
     "macro_news": {
       "status": "STALE",
-      "age_minutes": 103860.6
+      "age_minutes": 104354.7
     },
     "unified_signals": {
       "status": "STALE",
-      "age_minutes": 73899.2
+      "age_minutes": 74393.4
     },
     "economic_actuals": {
       "status": "STALE",
-      "age_minutes": 103860.7
+      "age_minutes": 104354.9
     },
     "range_context": {
       "status": "STALE",
-      "age_minutes": 103860.6
+      "age_minutes": 104354.7
     },
     "retail": {
       "status": "STALE",
-      "age_minutes": 103860.6
+      "age_minutes": 104354.8
     }
   },
   "macro_layers": {
     "reuters_fxstreet_catalysts": "UNAVAILABLE",
-    "calendar_schedule": "VERIFIED_WEEKLY_SCHEDULE_NO_OFFICIAL_ACTUALS",
+    "calendar_schedule": "UNAVAILABLE",
     "economic_actuals": "UNAVAILABLE",
     "sovereign_yield_differentials": "UNAVAILABLE",
     "policy_rates": "UNAVAILABLE",
@@ -74,15 +74,15 @@
     "atr_adr_session_levels": "PARTIAL_LEGACY_ATR_LEVELS",
     "independent_live_spreads": "UNAVAILABLE_BROKER_EXECUTABLE_QUOTE",
     "signal_history": "VERIFIED_RECORDED_SIGNAL_OBSERVATIONS",
-    "kospi_asian_equities": "UNAVAILABLE"
+    "kospi_asian_equities": "DATED_DAILY_CONTEXT_NOT_INTRADAY_KRX"
   },
   "asian_risk_context": {
     "source": "Trading Economics public KOSPI page (no key)",
-    "status": "DATED_NEWS_CONTEXT_ONLY",
-    "daily_reference_change_pct": null,
-    "daily_reference_level": null,
-    "reference_date_kst": null,
-    "risk_tier": "UNAVAILABLE",
+    "status": "DATED_DAILY_CONTEXT",
+    "daily_reference_change_pct": -2.05,
+    "daily_reference_level": 5139.0,
+    "reference_date_kst": "2026-12-28",
+    "risk_tier": "ELEVATED_DAILY_RISK_OFF",
     "dated_news_headline": "South Korean Shares Advance on Trade Truce",
     "dated_news_day": "2026-12-28",
     "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
@@ -109,101 +109,22 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "HPI m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "0.1%",
-          "previous": "0.0%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "S&P/CS Composite-20 HPI y/y",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "2.4%",
-          "previous": "2.6%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "API Weekly Statistical Bulletin",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T16:30:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 2551,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
-        "status": "DATED_NEWS_CONTEXT_ONLY",
-        "daily_reference_change_pct": null,
-        "daily_reference_level": null,
-        "reference_date_kst": null,
-        "risk_tier": "UNAVAILABLE",
+        "status": "DATED_DAILY_CONTEXT",
+        "daily_reference_change_pct": -2.05,
+        "daily_reference_level": 5139.0,
+        "reference_date_kst": "2026-12-28",
+        "risk_tier": "ELEVATED_DAILY_RISK_OFF",
         "dated_news_headline": "South Korean Shares Advance on Trade Truce",
         "dated_news_day": "2026-12-28",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
@@ -236,101 +157,22 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "HPI m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "0.1%",
-          "previous": "0.0%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "S&P/CS Composite-20 HPI y/y",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "2.4%",
-          "previous": "2.6%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "API Weekly Statistical Bulletin",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T16:30:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 2551,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
-        "status": "DATED_NEWS_CONTEXT_ONLY",
-        "daily_reference_change_pct": null,
-        "daily_reference_level": null,
-        "reference_date_kst": null,
-        "risk_tier": "UNAVAILABLE",
+        "status": "DATED_DAILY_CONTEXT",
+        "daily_reference_change_pct": -2.05,
+        "daily_reference_level": 5139.0,
+        "reference_date_kst": "2026-12-28",
+        "risk_tier": "ELEVATED_DAILY_RISK_OFF",
         "dated_news_headline": "South Korean Shares Advance on Trade Truce",
         "dated_news_day": "2026-12-28",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
@@ -363,96 +205,17 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "HPI m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "0.1%",
-          "previous": "0.0%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "S&P/CS Composite-20 HPI y/y",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "2.4%",
-          "previous": "2.6%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "API Weekly Statistical Bulletin",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T16:30:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 2551,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
-        "status": "DATED_NEWS_CONTEXT_ONLY",
+        "status": "DATED_DAILY_CONTEXT",
         "note": "General risk backdrop; not an FX trade signal"
       },
       "asian_risk_directional_note": "Not a direct directional driver",
@@ -481,118 +244,17 @@
       "h4_ema20_50": "BELOW_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "GBP",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T03:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 301,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "HPI m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "0.1%",
-          "previous": "0.0%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "S&P/CS Composite-20 HPI y/y",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "2.4%",
-          "previous": "2.6%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "API Weekly Statistical Bulletin",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T16:30:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 2551,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "GBP",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T03:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 301,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
-        "status": "DATED_NEWS_CONTEXT_ONLY",
+        "status": "DATED_DAILY_CONTEXT",
         "note": "General risk backdrop; not an FX trade signal"
       },
       "asian_risk_directional_note": "Not a direct directional driver",
@@ -621,101 +283,22 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "HPI m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "0.1%",
-          "previous": "0.0%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "S&P/CS Composite-20 HPI y/y",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "2.4%",
-          "previous": "2.6%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "API Weekly Statistical Bulletin",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T16:30:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 2551,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
-        "status": "DATED_NEWS_CONTEXT_ONLY",
-        "daily_reference_change_pct": null,
-        "daily_reference_level": null,
-        "reference_date_kst": null,
-        "risk_tier": "UNAVAILABLE",
+        "status": "DATED_DAILY_CONTEXT",
+        "daily_reference_change_pct": -2.05,
+        "daily_reference_level": 5139.0,
+        "reference_date_kst": "2026-12-28",
+        "risk_tier": "ELEVATED_DAILY_RISK_OFF",
         "dated_news_headline": "South Korean Shares Advance on Trade Truce",
         "dated_news_day": "2026-12-28",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
@@ -752,18 +335,18 @@
       "next_24h_events": [],
       "imminent_events": [],
       "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "VERIFIED",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
-        "status": "DATED_NEWS_CONTEXT_ONLY",
-        "daily_reference_change_pct": null,
-        "daily_reference_level": null,
-        "reference_date_kst": null,
-        "risk_tier": "UNAVAILABLE",
+        "status": "DATED_DAILY_CONTEXT",
+        "daily_reference_change_pct": -2.05,
+        "daily_reference_level": 5139.0,
+        "reference_date_kst": "2026-12-28",
+        "risk_tier": "ELEVATED_DAILY_RISK_OFF",
         "dated_news_headline": "South Korean Shares Advance on Trade Truce",
         "dated_news_day": "2026-12-28",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
@@ -800,18 +383,18 @@
       "next_24h_events": [],
       "imminent_events": [],
       "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "VERIFIED",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
-        "status": "DATED_NEWS_CONTEXT_ONLY",
-        "daily_reference_change_pct": null,
-        "daily_reference_level": null,
-        "reference_date_kst": null,
-        "risk_tier": "UNAVAILABLE",
+        "status": "DATED_DAILY_CONTEXT",
+        "daily_reference_change_pct": -2.05,
+        "daily_reference_level": 5139.0,
+        "reference_date_kst": "2026-12-28",
+        "risk_tier": "ELEVATED_DAILY_RISK_OFF",
         "dated_news_headline": "South Korean Shares Advance on Trade Truce",
         "dated_news_day": "2026-12-28",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
@@ -848,18 +431,18 @@
       "next_24h_events": [],
       "imminent_events": [],
       "event_risk": "NO_SCHEDULED_EVENT_24H",
-      "calendar_coverage": "VERIFIED",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
         "source": "Trading Economics public KOSPI page (no key)",
-        "status": "DATED_NEWS_CONTEXT_ONLY",
-        "daily_reference_change_pct": null,
-        "daily_reference_level": null,
-        "reference_date_kst": null,
-        "risk_tier": "UNAVAILABLE",
+        "status": "DATED_DAILY_CONTEXT",
+        "daily_reference_change_pct": -2.05,
+        "daily_reference_level": 5139.0,
+        "reference_date_kst": "2026-12-28",
+        "risk_tier": "ELEVATED_DAILY_RISK_OFF",
         "dated_news_headline": "South Korean Shares Advance on Trade Truce",
         "dated_news_day": "2026-12-28",
         "interpretation": "Risk-off corroboration only; no verified intraday quote or automatic FX direction changes",
@@ -892,41 +475,17 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "CAD",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T08:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 601,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "CAD",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T08:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 601,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
-        "status": "DATED_NEWS_CONTEXT_ONLY",
+        "status": "DATED_DAILY_CONTEXT",
         "note": "General risk backdrop; not an FX trade signal"
       },
       "asian_risk_directional_note": "Not a direct directional driver",
@@ -955,118 +514,17 @@
       "h4_ema20_50": "ABOVE_BOTH",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "CAD",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T08:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 601,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "HPI m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "0.1%",
-          "previous": "0.0%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "S&P/CS Composite-20 HPI y/y",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T09:00:00-05:00",
-          "forecast": "2.4%",
-          "previous": "2.6%",
-          "actual": null,
-          "minutes_until": 2101,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "API Weekly Statistical Bulletin",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-29T16:30:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 2551,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "CAD",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T08:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 601,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Goods Trade Balance",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "-145.7B",
-          "previous": "-149.5B",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        },
-        {
-          "title": "Prelim Wholesale Inventories m/m",
-          "currency": "USD",
-          "impact": "Low",
-          "event_at_et": "2026-12-28T08:30:00-05:00",
-          "forecast": "0.5%",
-          "previous": "0.9%",
-          "actual": null,
-          "minutes_until": 631,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
-        "status": "DATED_NEWS_CONTEXT_ONLY",
+        "status": "DATED_DAILY_CONTEXT",
         "note": "General risk backdrop; not an FX trade signal"
       },
       "asian_risk_directional_note": "Not a direct directional driver",
@@ -1095,41 +553,17 @@
       "h4_ema20_50": "MIXED",
       "timeframes_present": true,
       "higher_timeframe_conflict": false,
-      "upcoming_48h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "GBP",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T03:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 301,
-          "time_status": "UPCOMING"
-        }
-      ],
-      "next_24h_events": [
-        {
-          "title": "Bank Holiday",
-          "currency": "GBP",
-          "impact": "Holiday",
-          "event_at_et": "2026-12-28T03:00:00-05:00",
-          "forecast": "",
-          "previous": "",
-          "actual": null,
-          "minutes_until": 301,
-          "time_status": "UPCOMING"
-        }
-      ],
+      "upcoming_48h_events": [],
+      "next_24h_events": [],
       "imminent_events": [],
-      "event_risk": "EVENT_WITHIN_24H",
-      "calendar_coverage": "VERIFIED",
+      "event_risk": "NO_SCHEDULED_EVENT_24H",
+      "calendar_coverage": "UNVERIFIED",
       "forexfactory_positioning": null,
       "myfxbook_positioning": {
         "status": "UNAVAILABLE"
       },
       "asian_risk_context": {
-        "status": "DATED_NEWS_CONTEXT_ONLY",
+        "status": "DATED_DAILY_CONTEXT",
         "note": "General risk backdrop; not an FX trade signal"
       },
       "asian_risk_directional_note": "Not a direct directional driver",
@@ -1148,6 +582,7 @@
   "calendar_first_rule": "Every pair MUST display all upcoming events for both currencies in next 24 hours, regardless of impact. IMMINENT within 120 minutes prevents a normal entry signal; include forecasts and previous values. Do not infer releases from missing actuals.",
   "unverified_layers": [
     "reuters_fxstreet_catalysts",
+    "calendar_schedule",
     "economic_actuals",
     "sovereign_yield_differentials",
     "policy_rates",
@@ -1158,8 +593,7 @@
     "retail_positioning",
     "closed_15m30m_direction",
     "atr_adr_session_levels",
-    "independent_live_spreads",
-    "kospi_asian_equities"
+    "independent_live_spreads"
   ],
   "rule": "Never present technical watches as macro-confirmed or executable trades"
 }
